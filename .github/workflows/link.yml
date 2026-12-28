@@ -18,5 +18,8 @@ jobs:
 
       - name: Install  linker 
         run: pip install ruff
+       #This step will install and run the linter 
+      -  name: Check the file linting
+         run: ruff check .
 
 
