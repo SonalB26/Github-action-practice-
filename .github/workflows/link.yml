@@ -1,0 +1,22 @@
+# Goal : whenever someone changes the python code,
+#  the linter will check the syntax format indentation (linting) is correct or not.
+
+name: Auto_lint
+
+on:
+  push:
+    paths:
+      - '*.py'
+
+jobs:
+# This step will automatically checkout the code 
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone the code 
+        uses: actions/checkout@v7
+
+      - name: Install  linker 
+        run: pip install ruff
+
+
