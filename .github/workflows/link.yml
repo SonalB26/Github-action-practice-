@@ -1,6 +1,6 @@
 # Goal : whenever someone changes the python code,
 #  the linter will check the syntax format indentation (linting) is correct or not.
-name: auto_linker
+name: Auto_lint
 
 
 on: 
