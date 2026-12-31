@@ -1,0 +1,20 @@
+#created a linter flle to check my code and identify the syntax indentaations.
+name: Auto_linter
+
+on:
+  push:
+    paths:
+      - '*.py'
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "checkout the code"
+        uses: actions/checkout@v7
+
+      - name: "install python linter"
+        run: pip install ruff
+
+      - name: "checck the file linting"
+        run: ruff check .
+        
